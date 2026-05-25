@@ -1,0 +1,79 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "f084b6eb668b077d1fc5bdfcc1603e9654173e854555ee468c5b27d2b1a57138",
+    "telemetry.devDeviceId": "51ed1bde-07bd-4a40-b65f-b59f08704957",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/ahdip/Documents/CSE/Programming_projects"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1779726388831"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/ahdip/Documents/CSE/Programming_projects": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1779726388831": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#272822",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#272822",
+            "editorBackground": "#272822",
+            "titleBarBackground": "#1e1f1c",
+            "activityBarBackground": "#272822",
+            "sideBarBackground": "#1e1f1c",
+            "statusBarBackground": "#414339",
+            "statusBarNoFolderBackground": "#414339"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 231,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/ahdip/Documents/CSE/Programming_projects",
+            "backupPath": "/home/ahdip/.config/VSCodium/Backups/18e49a9071a65876feeb372e1f7bf124",
+            "uiState": {
+                "mode": 0,
+                "x": 360,
+                "y": 140,
+                "width": 1200,
+                "height": 800
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 231,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "4655b327fe9dd7f14eb31a98ed79095f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

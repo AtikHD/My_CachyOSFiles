@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 2
+    },
+    "auditLog": "/home/ahdip/.config/VSCodium/User/workspaceStorage/4655b327fe9dd7f14eb31a98ed79095f/redhat.java/.9e450bc0dc41a966ca1c3ecaab33838452f390f5-audit.json",
+    "files": [
+        {
+            "date": 1779726431409,
+            "name": "/home/ahdip/.config/VSCodium/User/workspaceStorage/4655b327fe9dd7f14eb31a98ed79095f/redhat.java/client.log.2026-05-25",
+            "hash": "5c60b8f32054c60a09a54b986f22d12c0171c00213f7b7a6912fe6569012ab15"
+        }
+    ],
+    "hashType": "sha256"
+}

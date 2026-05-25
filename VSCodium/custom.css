@@ -1,0 +1,10 @@
+body {
+    background-image: url("file:///home/ahdip/Downloads/Wallpapers/clouds_sky_fog_night_highway_dark_lights_tree.jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+.monaco-workbench {
+    background: rgba(0,0,0,0.3) !important;
+}

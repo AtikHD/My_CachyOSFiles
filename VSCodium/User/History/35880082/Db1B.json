@@ -1,0 +1,23 @@
+{
+    "redhat.telemetry.enabled": true,
+    "editor.fontSize": 20,
+    "workbench.colorTheme": "Monokai",
+    "background.enabled": true,
+    "background.editor": {
+
+        "useFront": true,
+        "style": {
+            "background-position": "100% 100%",
+            "background-size": "auto",
+            "opacity": 0.5
+        },
+        "styles": [
+            {},
+            {},
+            {}
+        ],
+        "images": [],
+        "interval": 0,
+        "random": false
+    }
+}

@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+/home/ahdip/.config/VSCodium/User/workspaceStorage/4655b327fe9dd7f14eb31a98ed79095f/redhat.java/ss_ws/.metadata/.plugins/org.eclipse.jdt.core

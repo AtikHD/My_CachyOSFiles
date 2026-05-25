@@ -1,0 +1,768 @@
+!SESSION 2026-05-25 22:27:11.702 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-b817ce3db7e289d8d0924a87b1004b8e.sock
+Command-line arguments:  -data /home/ahdip/.config/VSCodium/User/workspaceStorage/4655b327fe9dd7f14eb31a98ed79095f/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-b817ce3db7e289d8d0924a87b1004b8e.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.034
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.071
+!MESSAGE Started org.eclipse.buildship.core 25ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.072
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.172
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.232
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.235
+!MESSAGE Initializing JDT Language Server (Standard)
+	- Version: 1.58.0-SNAPSHOT (OSGi 1.58.0.202604150653)
+	- Git Commit: 7be965c - Update release date
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.610
+!MESSAGE ProjectRegistryRefreshJob finished 537ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.673
+!MESSAGE Setting /usr/lib/jvm/java-21-openjdk as 'JavaSE-21' environment (id:1779726433664)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.675
+!MESSAGE Setting java.home /usr/lib/jvm/java-21-openjdk as default global VM
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.676
+!MESSAGE Default VM Install changed from  1779726433656-/home/ahdip/.vscode-oss/extensions/redhat.java-1.54.0-linux-x64/jre/21.0.10-linux-x86_64 to 1779726433664-/usr/lib/jvm/java-21-openjdk
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.679
+!MESSAGE JVM Runtimes changed, saving new configuration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.682
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-gradle-3.17.3-universal/server/com.microsoft.gradle.bs.importer-0.5.4.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.682
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-debug-0.59.0-universal/server/com.microsoft.java.debug.plugin-0.53.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.683
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-dependency-0.27.4-universal/server/com.microsoft.jdtls.ext.core-0.24.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.684
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/com.microsoft.java.test.plugin-0.43.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.685
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-api_5.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.686
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.687
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-engine_5.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.688
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.689
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-migrationsupport_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.689
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-params_5.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.792
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-params_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:13.896
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-commons_1.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.000
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-commons_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.105
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-engine_1.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.212
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.320
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-launcher_1.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.428
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-launcher_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.537
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-runner_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.646
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-api_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.756
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.868
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-commons_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:14.980
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-engine_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.093
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.208
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-vintage-engine_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.232
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.apiguardian.api_1.1.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.233
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.eclipse.jdt.junit4.runtime_1.4.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.234
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.eclipse.jdt.junit5.runtime_1.2.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.235
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.eclipse.jdt.junit6.runtime_1.0.0.v20251112-1701.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.235
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.jacoco.core_0.8.14.202510111229.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.236
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.opentest4j_1.3.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.236
+!MESSAGE Installed reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-maven-0.45.3-universal/jdtls.ext/com.microsoft.java.maven.plugin/target/com.microsoft.java.maven.plugin-0.39.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.243
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.244
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.247
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-migrationsupport_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.251
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.eclipse.jdt.junit5.runtime_1.2.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.255
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.255
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-engine_1.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.257
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.258
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.eclipse.jdt.junit4.runtime_1.4.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.265
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-gradle-3.17.3-universal/server/com.microsoft.gradle.bs.importer-0.5.4.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.265
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.265
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-engine_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.265
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-launcher_1.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.266
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.opentest4j_1.3.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.266
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-commons_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.283
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-dependency-0.27.4-universal/server/com.microsoft.jdtls.ext.core-0.24.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.283
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-params_5.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.284
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-launcher_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.284
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-commons_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.290
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-debug-0.59.0-universal/server/com.microsoft.java.debug.plugin-0.53.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.341
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/com.microsoft.java.test.plugin-0.43.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.341
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.jacoco.core_0.8.14.202510111229.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.341
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-runner_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.348
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-maven-0.45.3-universal/jdtls.ext/com.microsoft.java.maven.plugin/target/com.microsoft.java.maven.plugin-0.39.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.348
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-suite-api_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.349
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-api_5.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.349
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-vintage-engine_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.349
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-platform-commons_1.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.349
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.eclipse.jdt.junit6.runtime_1.0.0.v20251112-1701.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.350
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-params_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.350
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/org.apiguardian.api_1.1.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.350
+!MESSAGE Started reference:file:/home/ahdip/.vscode-oss/extensions/vscjava.vscode-java-test-0.45.0-universal/server/junit-jupiter-engine_5.14.3.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.354
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.354
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.354
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.354
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getFileImports, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.355
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.362
+!MESSAGE RepositoryRegistryUpdateJob finished 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.367
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.377
+!MESSAGE Importers: GradleBuildServerProjectImporter, GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.390
+!MESSAGE Creating the Java project jdt.ls-java-project
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.420
+!MESSAGE Finished creating the Java project jdt.ls-java-project
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.930
+!MESSAGE Try to create an invisible project for the workspace /home/ahdip/Documents/CSE/Programming_projects
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.930
+!MESSAGE Creating the Java project Programming_projects_ae3fb1d
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.937
+!MESSAGE Finished creating the Java project Programming_projects_ae3fb1d
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.945
+!MESSAGE Successfully created a workspace invisible project Programming_projects_ae3fb1d
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.954
+!MESSAGE Progressive import: reporting 1 new project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.958
+!MESSAGE Workspace initialized in 596ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:15.983
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:16.298
+!MESSAGE >> Updating classpath for project Programming_projects_ae3fb1d
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:16.318
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:16.318
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:16.319
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:16.463
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:17.113
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:17.114
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:27:17.115
+!MESSAGE Validated 1. Took 50 ms
+
+!ENTRY java-debug 1 0 2026-05-25 22:27:18.902
+!MESSAGE Starting com.microsoft.java.debug.plugin
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:29:18.786
+!MESSAGE Maven Central search cancelled
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:38:40.541
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:38:41.014
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:38:41.015
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:38:41.015
+!MESSAGE Validated 1. Took 23 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:40:21.869
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:40:22.338
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:40:22.338
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:40:22.339
+!MESSAGE Validated 1. Took 20 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:40:23.424
+!MESSAGE Converting html to markdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:40:40.637
+!MESSAGE Converting html to markdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:11.623
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:12.089
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:12.089
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:12.090
+!MESSAGE Validated 1. Took 16 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:32.132
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:32.133
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:32.145
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:32.149
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
+!SESSION 2026-05-25 22:41:33.274 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-c9fd481947fbea0afa119a46cd1bcda7.sock
+Command-line arguments:  -data /home/ahdip/.config/VSCodium/User/workspaceStorage/4655b327fe9dd7f14eb31a98ed79095f/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-c9fd481947fbea0afa119a46cd1bcda7.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.345
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.378
+!MESSAGE Started org.eclipse.buildship.core 22ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.379
+!MESSAGE Started org.eclipse.m2e.core 1ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.453
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.491
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.493
+!MESSAGE Initializing JDT Language Server (Standard)
+	- Version: 1.58.0-SNAPSHOT (OSGi 1.58.0.202604150653)
+	- Git Commit: 7be965c - Update release date
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.853
+!MESSAGE ProjectRegistryRefreshJob finished 474ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.915
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getFileImports, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.916
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.917
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.917
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.917
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.917
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.933
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.954
+!MESSAGE RepositoryRegistryUpdateJob finished 25ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:36.973
+!MESSAGE Importers: GradleBuildServerProjectImporter, GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.518
+!MESSAGE Progressive import: reporting 1 new project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.522
+!MESSAGE Workspace initialized in 593ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.530
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.817
+!MESSAGE >> Updating classpath for project Programming_projects_ae3fb1d
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.835
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.836
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:37.838
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:38.073
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:38.741
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:38.742
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:38.745
+!MESSAGE Validated 1. Took 67 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:55.071
+!MESSAGE >> java/validateDocument
+
+!ENTRY java-debug 1 0 2026-05-25 22:41:55.319
+!MESSAGE Starting com.microsoft.java.debug.plugin
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:55.555
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:55.555
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:55.556
+!MESSAGE Validated 1. Took 34 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:57.816
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:58.293
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:58.294
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:41:58.294
+!MESSAGE Validated 1. Took 27 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:10.272
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:10.741
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:10.741
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:10.742
+!MESSAGE Validated 1. Took 19 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:23.888
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:23.889
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:23.911
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:23.915
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
+!SESSION 2026-05-25 22:42:25.534 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-a3c722398aab680409bad184619fb8a3.sock
+Command-line arguments:  -data /home/ahdip/.config/VSCodium/User/workspaceStorage/4655b327fe9dd7f14eb31a98ed79095f/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-a3c722398aab680409bad184619fb8a3.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:28.572
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:28.610
+!MESSAGE Started org.eclipse.buildship.core 24ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:28.610
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:28.711
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:28.728
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:28.731
+!MESSAGE Initializing JDT Language Server (Standard)
+	- Version: 1.58.0-SNAPSHOT (OSGi 1.58.0.202604150653)
+	- Git Commit: 7be965c - Update release date
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.104
+!MESSAGE ProjectRegistryRefreshJob finished 494ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.166
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.166
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.166
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.166
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.166
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.167
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getFileImports, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.167
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.167
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.167
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.167
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.167
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.168
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.181
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.189
+!MESSAGE RepositoryRegistryUpdateJob finished 11ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.204
+!MESSAGE Importers: GradleBuildServerProjectImporter, GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.709
+!MESSAGE Progressive import: reporting 1 new project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.712
+!MESSAGE Workspace initialized in 534ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.723
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.942
+!MESSAGE >> Updating classpath for project Programming_projects_ae3fb1d
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.970
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.970
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:29.972
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY java-debug 1 0 2026-05-25 22:42:30.182
+!MESSAGE Starting com.microsoft.java.debug.plugin
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:30.278
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:30.970
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:30.971
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:42:30.973
+!MESSAGE Validated 1. Took 45 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:43.348
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:43.827
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:43.827
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:43.827
+!MESSAGE Validated 1. Took 28 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:47.404
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:47.876
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:47.876
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:47.877
+!MESSAGE Validated 1. Took 22 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:50.949
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:51.419
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:51.420
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:51.420
+!MESSAGE Validated 1. Took 20 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:58.281
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:58.755
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:58.756
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:45:58.757
+!MESSAGE Validated 1. Took 23 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:03.634
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:04.101
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:04.101
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:04.102
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:10.416
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:10.881
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:10.881
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:10.881
+!MESSAGE Validated 1. Took 14 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:18.944
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:19.414
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:19.414
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:46:19.415
+!MESSAGE Validated 1. Took 20 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:48:13.870
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:48:14.333
+!MESSAGE begin problem for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:48:14.333
+!MESSAGE 1 problems reported for /PlayerTester.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:48:14.334
+!MESSAGE Validated 1. Took 13 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:48:23.668
+!MESSAGE Converting html to markdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:48:51.810
+!MESSAGE Converting html to markdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:50:11.510
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:50:11.511
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:50:11.533
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-05-25 22:50:11.537
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
