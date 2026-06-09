@@ -46,7 +46,7 @@ My_CachyOSFiles/
 
 ### Step 1: Clone repository
 
-git clone https://github.com/YOUR_USERNAME/My_CachyOSFiles.git
+git clone https://github.com/AtikHD/My_CachyOSFiles.git
 cd My_CachyOSFiles
 
 ---
